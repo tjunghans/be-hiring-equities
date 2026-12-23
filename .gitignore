@@ -6,3 +6,5 @@
 .project
 target
 activemq-data
+.github
+.vscode 
